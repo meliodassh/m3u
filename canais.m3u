@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="24hrsnovelas" tvg-name="24Hrs Novelas" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJPzv9XFIUKMgMsZArGoRkg4LETGSabe5TH4Zw2kpBgkniRhwWzI1hKL8Sv9aw56_n6-5GzO5kLTAYyK0uklFaY0gyvW67ku6TH47EpX2AAWVDTWw3rLDWyY98JvM4KG2oEI_DIRk5VaGzwG5DhCd8SRvmuZ3RzdNZmH3HQa0CtwTv_Ca86KgvF-QWTe8/s1536/1000800775.png" group-title="Filmes e Series",24Hrs Novelas
+https://stmv7.voxtvhd.com.br/lucas3274/lucas3274/playlist.m3u8
 #EXTINF:-1 tvg-id="adultswin" tvg-name="AdultSwin" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM63OlNMwD1P2HVBgLD76970qpb53iRp_pP-lpS7dRhcfgQ_1-aItcmCwub9nC458W6Kq5uRfJ6id3BEXqkB4LjKICsiDPn_bmVoEgGJNeTvpcDNdJ3IYjsgKDUwVnRmo5IUvkGC3k5HEdbfRuiUiUuJ7ghL9wkTGdt7r0VUqkHpTGWZvEvOdyvHawEj8J/s200/1000094303.png" group-title="Kids",AdultSwin
 https://eitvplay.appmembers.com.br/event48/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-id="ae" tvg-name="A&E" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrmfxZGfmdZuh_LjjcP6awqaQ_mIvX9wgecg46vqdXdn86d0nv_6KXYUc8VsHrhlfEbJsouQmFN_s4z43bnc5qokx0GKAWkih3CJORb97Kme6dZgXhpKcwaSx3AkP2Gc3RSbcE5rMrpPSkDgsJPNUPhc9LnFLW1bfBfw2wZrHhEUMWcos_fJ27mis_TAb-/s500/1000094503.png" group-title="Filmes e Series",A&E
@@ -81,7 +83,7 @@ https://bunny-cdn-2.noflix.top/?channel=GLOBO_SP
 https://cng-cngt.otteravision.com/cng/cngt/cngt_720.m3u8
 #EXTINF:-1 tvg-id="halloanimes" tvg-name="Hallo Animes" tvg-logo="https://hallo.tv.br/img/ANIME.png" group-title="Kids",Hallo Animes
 https://bunny-cdn-2.noflix.top/?channel=HALLO_ANIME
-#EXTINF:-1 tvg-id="hbo" tvg-name="HBO+" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5-Wdb91-q33y_RFwQIILuFAXgc5drwKdiMiK-FPSAg2ZcOBSDWdO43m23cM6x8I6TLrJTKSw5XGCnN8wUW-26lMgYaTERP2T9lebPrcDnhWZJVMgV1OY3J5Qt7tE7xsnZpeoTGETPb2QI6GbwXb58fKWc7vOtvULM6zylIW6PJ35BT_6XusCmwMSTwZaw/s200/1000094456.png" group-title="Filmes e Series",HBO+
+#EXTINF:-1 tvg-id="hbo" tvg-name="HBO" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh17PvJ6y6IwCXOAi7_KbsNzClpOEjYJYuNG2-0uwVmNFGEhBWmk5Z-4co30sMM4MVKHGWVwBZyh1hZ45tyvWJmRiK4Jqe8BqmyyerPDRzR2u6lqV_uoatcUiYddWnQJPfCbv_tJH8sIpZj7fMDhNaja0-u4IfaCSgiLntYO9IxeEbNJWYJFc-Pnk2Oou4K/s500/1000094455.png" group-title="Filmes e Series",HBO
 https://bunny-cdn-2.noflix.top/?channel=HBO
 #EXTINF:-1 tvg-id="hbo2" tvg-name="HBO 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh17PvJ6y6IwCXOAi7_KbsNzClpOEjYJYuNG2-0uwVmNFGEhBWmk5Z-4co30sMM4MVKHGWVwBZyh1hZ45tyvWJmRiK4Jqe8BqmyyerPDRzR2u6lqV_uoatcUiYddWnQJPfCbv_tJH8sIpZj7fMDhNaja0-u4IfaCSgiLntYO9IxeEbNJWYJFc-Pnk2Oou4K/s500/1000094455.png" group-title="Filmes e Series",HBO 2
 https://bunny-cdn-2.noflix.top/?channel=HBO2
@@ -113,6 +115,20 @@ https://bunny-cdn-2.noflix.top/?channel=NSPORTS
 https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-id="paieterno" tvg-name="Pai Eterno" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQRFQEGyP8x8LglUWRviZrwyVkwZ1dNzeT10ZVp05Hf2-gy_qA7EK9RGqJxHSEIJYmRF-2gHv_EXLrzL2Ne9N9MicLhyphenhyphenogQloQyKdH0bOvapgfVM4F8PqAOdlNo4yPZN2m-QvUB-Z3kUjn3qLnqC6oMmBkpnqLkqZ-brGcIzjrnfFkfOC3SK-1mJg1QGb8/s200/1000094449.png" group-title="Abertos",Pai Eterno
 https://bunny-cdn-2.noflix.top/?channel=PAI_ETERNO
+#EXTINF:-1 tvg-id="premiere2" tvg-name="Premiere 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 2
+https://play.bnbm819.workers.dev/stream/premiere-2-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiere3" tvg-name="Premiere 3" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 3
+https://play.bnbm819.workers.dev/stream/premiere-3-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiere4" tvg-name="Premiere 4" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 4
+https://play.bnbm819.workers.dev/stream/premiere-4-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiere5" tvg-name="Premiere 5" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 5
+https://play.bnbm819.workers.dev/stream/premiere-5-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiere6" tvg-name="Premiere 6" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 6
+https://play.bnbm819.workers.dev/stream/premiere-6-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiere7" tvg-name="Premiere 7" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere 7
+https://play.bnbm819.workers.dev/stream/premiere-7-hd-p/playlist.m3u8
+#EXTINF:-1 tvg-id="premiereclubes" tvg-name="Premiere Clubes" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvobTg1nwGv6Aa4vd9q9iCozx0eaUJG2rAml-DXf5N1HoXLwm4LZcEb8i5ChNxbLunF5i4FaQZHBGMjoi5dOPZOm0jhLj5KvmUnX0IG_eaLoxSLcCKXsuWCMHIu45kecXJa9gctpaWe_fMWVbbwY8HpMCAvxJ8J5KUpR2hzp-qiT8D1SfnmCyM5D0z4nmm/s500/1000089572.png" group-title="Esportes",Premiere Clubes
+https://play.bnbm819.workers.dev/stream/premiere-clubes-hd-p/playlist.m3u8
 #EXTINF:-1 tvg-id="recordgoias" tvg-name="Record Goias" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBOY3zDLWdhKIEeCK-jprhDnGtvTkEqZC23WLoBPIbLngTb3EmJw7jyx9faTV0xKjSpTkyrzSYrQsCsdIHizWaQ5Nv9LaNnwcBXPVNThYNkgG9OTF9eOKynxW-qW3v01E9QrxxRbFG_JNhyphenhyphenZ2ZeoZNc31JTn6V9nJUlvYg64-ZKW1HCP7lJ-xHS4wwlqri/s500/1000148655.png" group-title="Abertos",Record Goias
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="recordnews" tvg-name="Record News" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh724qcqRrYseEChf4sVphF9-zv30EctuE4FaMPpPmpICzBn9HV6bxLxqYKcFbvkmeTvC2MDgHfmj19Wvm7ocrz8RJiUPKyEIyepE7ten09I8TvD9t_wOzDye1L1YaURx7HLZOshzBlz_llz3mGMv_oL2Eucn3kuRWfbiycFwQS1-eMFtWXpZaNoBHezily/s200/1000100484.png" group-title="Noticias",Record News
